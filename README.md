@@ -1,5 +1,5 @@
 # Deskboard
-**A local-first board and planner that lives on your second monitor.** A desktop app for Windows and macOS that started as a tool for myself and is turning into a product.
+**A local-first board and planner that lives on your second monitor.** A desktop app for Windows and macOS that started as a tool for myself.
 
 **Status:** In progress · v0.5.0
 
@@ -7,8 +7,7 @@
 
 > 🔒 **Source code is private.** This repo is a showcase of the product, its features and its architecture.
 
-<!-- screenshot here: board on second monitor -->
-<!-- Loom walkthrough here -->
+![Deskboard board with calendar panel](img/screenshots/deskboard-board.webp)
 
 ## Who it's for
 People with a two-monitor setup who want their notes, tasks and calendar always visible without living in browser tabs.
@@ -20,8 +19,7 @@ People with a two-monitor setup who want their notes, tasks and calendar always 
 - **Phone view over local Wi-Fi**
 - **Local-first**: your data stays on your machine
 
-<!-- screenshot here: planner -->
-<!-- screenshot here: phone view -->
+![Deskboard Student board](img/screenshots/deskboard-student-board.webp)
 
 ## Architecture (high level)
 ```mermaid
